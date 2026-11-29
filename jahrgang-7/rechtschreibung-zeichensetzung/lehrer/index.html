@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lehrerversion · Rechtschreib-Mission · Deutsch Jg. 7</title>
+<style>
+  :root { --p: #00796b; --pd: #004d40; --a: #ffb300; --bg: #f3f6f5; --ink: #1d2433; --muted: #5d667a; --line: #dfe5e3; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.55; }
+  header { background: linear-gradient(135deg, var(--pd), var(--p)); color: #fff; padding: 2rem 1.5rem 1.6rem; text-align: center; }
+  header a { color: #fff; opacity: .85; text-decoration: none; font-size: .95rem; }
+  header h1 { margin: .3rem 0 .2rem; font-size: clamp(1.5rem, 4.5vw, 2.2rem); }
+  header p { margin: 0; opacity: .9; }
+  main { max-width: 960px; margin: 0 auto; padding: 1.2rem 1rem 3rem; }
+  section { background: #fff; border-radius: 14px; padding: 1.2rem 1.4rem; margin: 1rem 0; box-shadow: 0 3px 14px rgba(0,77,64,.08); }
+  h2 { color: var(--pd); margin-top: 0; font-size: 1.3rem; }
+  h3 { color: var(--pd); font-size: 1.05rem; margin: 1.2rem 0 .4rem; }
+  table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+  th, td { border-bottom: 1px solid var(--line); padding: .5rem .45rem; text-align: left; vertical-align: top; }
+  th { background: #eef5f3; }
+  .tag { display: inline-block; background: #fff4d6; color: #7a5200; border-radius: 999px; padding: .1rem .55rem; font-size: .8rem; font-weight: 700; }
+  .loes { background: #fbfcfc; border: 1px solid var(--line); border-radius: 10px; padding: .7rem .9rem; line-height: 1.9; }
+  .loes b { color: #0b6b3a; }
+  .loes u { text-decoration: underline dotted #888; color: var(--muted); }
+  .loes .k { color: #d81b60; font-size: 1.15em; }
+  .loes .k.opt { color: #8a7bd0; font-size: .95em; }
+  .loes .wrong { background: #fde8e8; border-radius: 4px; padding: 0 .2rem; }
+  ol.mc li { margin: .35rem 0; }
+  .muted { color: var(--muted); }
+  .btn { display: inline-block; background: var(--p); color: #fff; text-decoration: none; font-weight: 700; padding: .6rem 1rem; border-radius: 10px; }
+  .toc a { color: var(--pd); font-weight: 600; }
+  @media print { header { padding: 1rem; } section { box-shadow: none; border: 1px solid #ccc; break-inside: avoid; } .noprint { display: none; } }
+</style>
+</head>
+<body>
+<header>
+  <a href="../">← Zur Schülerseite</a>
+  <h1>Lehrerversion · Rechtschreib-Mission</h1>
+  <p>Deutsch · Jahrgang 7 · Übungsstunde (120 min) im Anschluss an die Klassenarbeit</p>
+</header>
+<main>
+
+<section class="noprint toc">
+  <b>Inhalt:</b> <a href="#ueberblick">Überblick</a> · <a href="#verlauf">Stundenverlauf</a> · <a href="#diff">Differenzierung &amp; Spielmechanik</a> · <a href="#technik">Technik &amp; Organisation</a> · <a href="#bewertung">Sonstige Mitarbeit</a> · <a href="#loesungen">Lösungen</a>
+  <p style="margin-bottom:0"><a class="btn" href="../">Schülerseite öffnen</a></p>
+</section>
+
+<section id="ueberblick">
+  <h2>Überblick</h2>
+  <p>Die Schülerinnen und Schüler üben nach der Klassenarbeit selbstständig am iPad die vier Rechtschreib- und Zeichensetzungsbereiche der Lehrwerksseiten (das/dass, Nominalisierungen, Komma in der Satzreihe, Komma im Satzgefüge). Alle Aufgaben sind neu formuliert und an den Lehrwerksseiten orientiert. Jede Aufgabe kontrolliert sich sofort selbst. Die Stunde endet mit einem digitalen <b>Missionsbericht</b>, den die Lernenden als Screenshot abgeben.</p>
+  <h3>Ziele / Kompetenzen</h3>
+  <p class="muted">Orientierung am Kernlehrplan Deutsch Gymnasium NRW (Inhaltsfeld Sprache – Rechtschreibung und Zeichensetzung) und am schulinternen Lehrplan; bitte mit dem schulinternen Curriculum der Fachschaft abgleichen.</p>
+  <ul>
+    <li>Die SuS <b>unterscheiden</b> „das“ (Artikel, Relativ- und Demonstrativpronomen) und „dass“ (Konjunktion) mithilfe der Ersatzprobe.</li>
+    <li>Die SuS <b>erkennen</b> nominalisierte Verben und Adjektive an Signalwörtern (Artikel, Präposition + Artikel, Mengenwörter, Pronomen) und schreiben sie groß; sie <b>grenzen</b> attributive Adjektive davon <b>ab</b>.</li>
+    <li>Die SuS <b>setzen</b> Kommas zwischen Hauptsätzen (Satzreihe) und <b>begründen</b>, wann vor „und/oder“ ein Komma stehen kann.</li>
+    <li>Die SuS <b>grenzen</b> Nebensätze an Signalwort und Verbendstellung <b>ab</b> und setzen die Kommas (auch bei eingeschobenen Relativsätzen).</li>
+    <li>Die SuS <b>überprüfen</b> einen KI-„korrigierten“ Text kritisch und <b>überarbeiten</b> ihn (Medienkompetenz, Sprachbewusstsein).</li>
+    <li>Die SuS <b>schätzen</b> ihren Lernstand vor und nach der Übung <b>ein</b> und <b>formulieren</b> einen eigenen Vorsatz (Metakognition).</li>
+  </ul>
+</section>
+
+<section id="verlauf">
+  <h2>Stundenverlauf (120 Minuten)</h2>
+  <table>
+    <tr><th>Zeit</th><th>Phase</th><th>Schülertätigkeit</th><th>Lehrkraft</th><th>Sozialform</th></tr>
+    <tr><td>0–5</td><td>Einstieg</td><td>Seite öffnen, Vornamen eingeben, Plan lesen</td><td>Kurze Rückmeldung zur Klassenarbeit (Fehlerschwerpunkte nennen), Ziel und Ablauf transparent machen, ggf. Link/QR-Code an die Tafel</td><td>Plenum</td></tr>
+    <tr><td>5–15</td><td>Check-in</td><td>Selbsteinschätzung zu den 4 Bereichen + Blitz-Check (4 Fragen, je 1 Versuch) → Startempfehlung je Mission</td><td>Beobachten, bei Technikproblemen helfen</td><td>EA</td></tr>
+    <tr><td>15–95</td><td>Missionen 1–4</td><td>Freie Reihenfolge; je Mission mind. 2 von 3 Stufen (Basis/Profi/Expert:in) für das Abzeichen; Regelkarte, abgestufte Tipps, Lösung nach 2 Fehlversuchen</td><td>Lernbegleitung, gezielt zu SuS mit vielen 👀 (Lösung angesehen); optional Mini-Input für Kleingruppe am Lehrertisch (z. B. Komma vor „und“)</td><td>EA, bei Bedarf PA (Tandem-Hilfe: „Erst Tipp, dann Partner, dann Lehrkraft“)</td></tr>
+    <tr><td>95–110</td><td>Bossrunde</td><td>KI-Fehlertext mit 8 versteckten Fehlern + Blitz-Mix (5 Fragen); öffnet sich, wenn in jeder Mission mind. 1 Stufe geschafft ist</td><td>Kurzes Gespräch: Warum muss man KI-Korrekturen prüfen?</td><td>EA</td></tr>
+    <tr><td>110–120</td><td>Check-out</td><td>Selbsteinschätzung nachher, Vorsatz-Satz schreiben, Missionsbericht als Screenshot abgeben</td><td>Abgabe einsammeln (z. B. AirDrop, Lernplattform), kurzer Ausblick</td><td>EA / Plenum</td></tr>
+  </table>
+  <p class="muted">Schnelle SuS: alle 14 Aufgaben, Expert:innen-Stufen, Rang „Rechtschreib-Legende“ (420 XP). Langsamere SuS: Basis + eine weitere Stufe je Mission reicht; die Bossrunde kann als Hausaufgabe oder Einstieg in die nächste Stunde dienen (der Fortschritt bleibt auf dem iPad gespeichert).</p>
+</section>
+
+<section id="diff">
+  <h2>Differenzierung &amp; Spielmechanik</h2>
+  <table>
+    <tr><th>Element</th><th>Umsetzung</th></tr>
+    <tr><td>3 Niveaus</td><td>🟢 Basis (Lücken/markierte Wörter, wenige Fallen) · 🟡 Profi (längere Texte, Begründungen, optionale Kommas) · 🔴 Expert:in (Fehlertexte, Fallen wie <i>das frühe Aufstehen</i>, Artikel vs. Relativpronomen)</td></tr>
+    <tr><td>Startempfehlung</td><td>Aus Check-in: Blitz-Frage richtig <i>und</i> Selbsteinschätzung 🙂/😎 → Start bei Profi, sonst Basis</td></tr>
+    <tr><td>Lernhilfen</td><td>Regelkarte je Mission (beim ersten Öffnen aufgeklappt), 2 gestufte Tipps je Aufgabe, Glossar (13 Fachbegriffe), Lösung einsehbar nach 2 Prüfversuchen</td></tr>
+    <tr><td>Feedback</td><td>Nach „Prüfen“: grün/rot je Stelle + Fehlerzählung (z. B. „2 Kommas fehlen“). Fehlende Kommas werden <i>nicht</i> angezeigt, nur gezählt. In der Bossrunde werden nur selbst geänderte Stellen markiert.</td></tr>
+    <tr><td>XP</td><td>Basis 20 · Profi 30 · Expert:in 40 · Boss 60 + 40 (max. 460 XP). 1. Versuch 100 %, 2. Versuch 70 %, danach 40 %; Lösung angesehen: 5 XP. Bei MC-Aufgaben zählt der erste Versuch je Frage.</td></tr>
+    <tr><td>Ränge</td><td>🐣 Komma-Küken (0) · 📘 Regel-Rookie (80) · 🕵️ Satz-Detektiv:in (180) · 🥷 Grammatik-Ninja (300) · 👑 Rechtschreib-Legende (420)</td></tr>
+    <tr><td>Abzeichen</td><td>🏅 je Mission bei mind. 2 geschafften Stufen; 🏆 für beide Bossteile</td></tr>
+  </table>
+</section>
+
+<section id="technik">
+  <h2>Technik &amp; Organisation</h2>
+  <ul>
+    <li><b>Link für die SuS:</b> <code id="url"></code></li>
+    <li>Läuft in Safari auf dem iPad, ohne Anmeldung, ohne Tracking. Der Fortschritt wird nur lokal im Browser gespeichert (bleibt bis „Neu starten“ erhalten). Im privaten Safari-Modus kann der Fortschritt beim Schließen verloren gehen.</li>
+    <li>Ergebnisse werden komplett auf dem iPad bearbeitet (kein Heft nötig). Nachweis: Screenshot des Missionsberichts (Datum, Uhrzeit, Arbeitszeit, XP, Sterne je Aufgabe, Selbsteinschätzung vorher/nachher, Vorsatz).</li>
+    <li>Sterne-Legende im Bericht: ⭐⭐⭐ erster Versuch · ⭐⭐ zweiter · ⭐ später · 👀 Lösung angesehen.</li>
+  </ul>
+</section>
+
+<section id="bewertung">
+  <h2>Kriterien für die Sonstige Mitarbeit (Vorschlag)</h2>
+  <table>
+    <tr><th>Kriterium</th><th>Hinweis im Missionsbericht</th></tr>
+    <tr><td>Arbeitsumfang und Ausdauer</td><td>Anzahl geschaffter Aufgaben (Richtwert: mind. 8 von 14), Abzeichen</td></tr>
+    <tr><td>Selbstständigkeit</td><td>Wenige 👀; sinnvoller Einsatz von Tipps und Regelkarte (Beobachtung)</td></tr>
+    <tr><td>Anspruchsniveau</td><td>Bearbeitung von Profi-/Expert:innen-Stufen, Bossrunde</td></tr>
+    <tr><td>Reflexion</td><td>Realistische Selbsteinschätzung, konkreter Vorsatz-Satz (sprachlich korrekt)</td></tr>
+  </table>
+  <p class="muted">XP eignen sich nicht als Notengrundlage (Versuchsabzüge, Zufall beim Raten), sondern als Motivations- und Gesprächsanlass.</p>
+</section>
+
+<section id="loesungen">
+  <h2>Lösungen</h2>
+  <p class="muted">Legende: <b>fett/grün</b> = richtige Form · <u>unterstrichen</u> = Falle, bleibt klein · <b class="k" style="color:#d81b60">,</b> = Pflichtkomma · <span style="color:#8a7bd0">(,)</span> = Komma möglich · <span class="wrong">markiert</span> = im Aufgabentext falsch vorgegeben</p>
+  <div id="loes"></div>
+</section>
+
+<section>
+  <h2>Grundlage und Quellen</h2>
+  <ul>
+    <li>Lehrwerksseiten der Klasse (Fotos): „das oder dass?“ (S. 76), „Nominalisierungen“ (S. 82), „Zeichensetzung: Das Komma in der Satzreihe / im Satzgefüge“. Die Übungstexte der Seite sind eigene, neu formulierte Texte.</li>
+    <li>Amtliches Regelwerk: Rat für deutsche Rechtschreibung, <a href="https://www.rechtschreibrat.com/regeln-und-woerterverzeichnis/" target="_blank" rel="noopener">Regeln und Wörterverzeichnis</a> (u. a. Kommasetzung zwischen gleichrangigen Hauptsätzen mit „und/oder“ als freigestellt).</li>
+  </ul>
+</section>
+
+</main>
+<script src="../assets/daten.js"></script>
+<script src="../assets/parser.js"></script>
+<script>
+(function () {
+  document.getElementById("url").textContent = location.href.replace(/lehrer\/(index\.html)?(#.*)?$/, "");
+  var out = document.getElementById("loes"), D = window.RS, ST = ["🟢 Basis", "🟡 Profi", "🔴 Expert:in"];
+  function txt(t) {
+    var toks = RSParse(t.text, t.komma), parts = [];
+    toks.forEach(function (k) {
+      var w;
+      if (k.kind === "word") w = k.text;
+      else if (k.kind === "gap") { var bad = k.init >= 0 && k.init !== k.a; w = k.pre + "<b" + (bad ? " class='wrong'" : "") + ">" + k.opts[k.a] + "</b>" + k.post; }
+      else { var badc = k.init !== k.want; w = k.pre + (k.want ? "<b" + (badc ? " class='wrong'" : "") + ">" + RSParse.cap(k.base) + "</b>" : "<u" + (badc ? " class='wrong'" : "") + ">" + k.base + "</u>") + k.post; }
+      if (k.slot) {
+        if (k.slot.want === "req") w += "<b class='k" + (k.slot.init ? "" : (t.versteckt || t === D.boss.teil1 ? " wrong" : "")) + "'>,</b>";
+        else if (k.slot.want === "opt") w += "<b class='k opt'>(,)</b>";
+        else if (k.slot.init) w += "<span class='wrong'>&nbsp;,&nbsp;</span>";
+      }
+      parts.push(w);
+    });
+    return "<div class='loes'>" + parts.join(" ") + "</div>";
+  }
+  function mc(t) {
+    return "<ol class='mc'>" + t.fragen.map(function (q) { return "<li>" + q.q + "<br>→ <b>" + q.opts[q.a] + "</b> <span class='muted'>– " + q.why + "</span></li>"; }).join("") + "</ol>";
+  }
+  var html = "<h3>Check-in (Blitz-Check)</h3><ol class='mc'>" + D.checkin.map(function (q) { return "<li>" + q.q + " → <b>" + q.opts[q.a] + "</b></li>"; }).join("") + "</ol>";
+  D.missionen.forEach(function (m, mi) {
+    html += "<h3>" + m.icon + " Mission " + (mi + 1) + ": " + m.titel + " <span class='tag'>" + m.thema + "</span></h3>";
+    m.level.forEach(function (l, li) {
+      html += "<p style='margin:.8rem 0 .3rem'><b>" + ST[li] + "</b> – <span class='muted'>" + l.auftrag + "</span></p>" + (l.typ === "mc" ? mc(l) : txt(l));
+    });
+  });
+  var B = D.boss;
+  html += "<h3>🤖 Bossrunde: KorrekTOR 3000</h3><p style='margin:.3rem 0'><b>Teil 1 – Fehlerjagd</b> <span class='muted'>(8 Fehler: 3 fehlende Kommas nach „hoffen“, „Buffet“, „sicher“; überflüssiges Komma vor „müde“; „dass“ nach „hoffen“; „Backen“, „leckere“, „Süßes“)</span></p>" + txt(B.teil1) +
+          "<p style='margin:.8rem 0 .3rem'><b>Teil 2 – Blitz-Mix</b></p>" + mc(B.teil2);
+  out.innerHTML = html;
+})();
+</script>
+</body>
+</html>
